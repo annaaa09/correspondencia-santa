@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #F0EDE9;
+    color: #304830;
+    font-family: "The Seasons", Georgia, serif;
+  }
+}
+
+/* Fondo ilustrado navideño con guirnaldas y estrellas */
+.fondo-navidad {
+  background-color: #F0EDE9;
+  background-image: url("/images/fondo-navidad.jpg");
+  background-repeat: repeat;
+  background-size: 520px auto;
+  background-position: top center;
+}
+
+/* Patrón clásico de borde aéreo postal con la paleta oficial */
+.borde-postal {
+  background-image: repeating-linear-gradient(-45deg,
+      #486030 0px,
+      #486030 12px,
+      #F0EDE9 12px,
+      #F0EDE9 22px,
+      #A84860 22px,
+      #A84860 34px,
+      #F0EDE9 34px,
+      #F0EDE9 44px);
+}
+
+/* Sello postal con borde dentado perforado */
+.sello-postal-perforado {
+  background-color: #A86060;
+  background-image:
+    radial-gradient(circle at 0 5px, #F0EDE9 3px, transparent 3.5px),
+    radial-gradient(circle at 100% 5px, #F0EDE9 3px, transparent 3.5px),
+    radial-gradient(circle at 5px 0, #F0EDE9 3px, transparent 3.5px),
+    radial-gradient(circle at 5px 100%, #F0EDE9 3px, transparent 3.5px);
+  background-size:
+    10px 10px,
+    10px 10px,
+    10px 10px,
+    10px 10px;
+  background-position:
+    left top,
+    right top,
+    left top,
+    left bottom;
+  background-repeat: repeat-y, repeat-y, repeat-x, repeat-x;
+}
